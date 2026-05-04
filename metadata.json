@@ -1,0 +1,6 @@
+{
+  "name": "SnapSolve AI",
+  "description": "An AI-powered problem solver that analyzes photos of math and science questions to provide step-by-step solutions via Gemini Vision.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
